@@ -1,0 +1,28 @@
+{
+  "source_video": "demo_assets/sample_subtitles.mp4",
+  "language": "en",
+  "model": "synthetic-demo",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 1.3,
+      "midpoint": 0.65,
+      "text": "hello there"
+    },
+    {
+      "id": 1,
+      "start": 1.45,
+      "end": 3.2,
+      "midpoint": 2.325,
+      "text": "we keep talking"
+    },
+    {
+      "id": 2,
+      "start": 4.0,
+      "end": 5.0,
+      "midpoint": 4.5,
+      "text": "next subtitle"
+    }
+  ]
+}
